@@ -2374,3 +2374,10 @@ https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uaXdnZnk0eVVoX3J4Vy1IVjJKQXB
 https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUdCb0d4XzE3cmhtaGJjLW1tWmFNMTBNQ3JXNHI4Y3BtckVkSm5kNm5SNGFxNHVKTURMM0tvYXRQZ21HWnJjc2F1X2lfWG9nWmI5Y2RCa1EyMkdMQUFFc0dseXlrNmllbVRPTVRTNlpDVkRfVUFiVXl6UWprQzBhOExiTQ?oc=5
 https://news.google.com/rss/articles/CBMimwFBVV95cUxQTE8wVmxBcU50NzBPSXlFdGpsY240QTU1dG5JdnU0aHUwM09Zc1dWbEZfeS03eXdJenk2Nm12djZXODhxd3RfNXV1OXBtRy05QVRLdHE3YV9SQnhITkEzRWx3R3ZGM3lDRmF4ZXRtb01WendUcjAzVy1XckJKeGNoS3VDMENKWWNsRTF1dzliSTd4TTFtTGVYT2ctcw?oc=5
 https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/
+https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/
+https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/
+https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/
+https://openai.com/business/customer-stories/netomi-2026
+https://huggingface.co/blog/allenai/dr-tulu2
+https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjR4Z0psZm11WHpKeDdoWEYxazlRZlJubDRGTmx1bnExWDdkT3NDQXp5WG5LWUpLNDl5bzVydUdJTGpKUlgwMk1MTWlKd1JGa2NsWHk2ejY2cUpVeUF3bXM5cUdaQ1FyY1ZFOUFLU1BXWFR2S1lsMHR1dDVlNXN6WTVzTm1feU81T1NRd2huVEJ0MXlPbkZOTGdQYkxvTUY1VjVicmc0Y3QxVmVHQW5DZ25namdaSVF0WGc?oc=5
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVnpDbGpSS2gwNVdvZ1VBaUtCbm1FNkw5NTQ0cEZpT0lPRW5qaGFSeFNleDNqdmFtMTN6aWIxTE5XMERWQlgwQmltdFc2c19tV3o4VVp2Ymg4c1l3UXBOa0lJSVdWZk5nSDl0bXM2VlZXekVXb0V6YmxiYnVqSjVaM1JNVG1GX0J2Yk9iODM4dkYyNWRkU2tENExpVXdhYUVIZ1l3WF9VYXN1QQ?oc=5
