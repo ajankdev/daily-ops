@@ -2381,3 +2381,9 @@ https://openai.com/business/customer-stories/netomi-2026
 https://huggingface.co/blog/allenai/dr-tulu2
 https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjR4Z0psZm11WHpKeDdoWEYxazlRZlJubDRGTmx1bnExWDdkT3NDQXp5WG5LWUpLNDl5bzVydUdJTGpKUlgwMk1MTWlKd1JGa2NsWHk2ejY2cUpVeUF3bXM5cUdaQ1FyY1ZFOUFLU1BXWFR2S1lsMHR1dDVlNXN6WTVzTm1feU81T1NRd2huVEJ0MXlPbkZOTGdQYkxvTUY1VjVicmc0Y3QxVmVHQW5DZ25namdaSVF0WGc?oc=5
 https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVnpDbGpSS2gwNVdvZ1VBaUtCbm1FNkw5NTQ0cEZpT0lPRW5qaGFSeFNleDNqdmFtMTN6aWIxTE5XMERWQlgwQmltdFc2c19tV3o4VVp2Ymg4c1l3UXBOa0lJSVdWZk5nSDl0bXM2VlZXekVXb0V6YmxiYnVqSjVaM1JNVG1GX0J2Yk9iODM4dkYyNWRkU2tENExpVXdhYUVIZ1l3WF9VYXN1QQ?oc=5
+https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/
+https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/
+https://github.com/GoogleCloudPlatform/k8s-config-connector/releases/tag/v1.126.1
+https://openai.com/business/customer-stories/momentic
+https://huggingface.co/blog/allenai/molmoweb2
+https://backstage.io/blog/2026/12/01/backstagecon-kubecon-na-26-salt-lake-city
