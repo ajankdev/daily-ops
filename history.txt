@@ -2505,3 +2505,5 @@ https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache
 https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/
 https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
 https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaFBwWmdtNjZ6Mkg0NXRDYlRad1kwZ05LTHBXWlZVQjltS21LUEd0S2ZTU3RCRkttVEYxa3Z0dnpZcGVtalh1bUEwcWpNLXZCcnpuZ3B3aWd0YzV4Q1JRdHQxM1QybTA4dWVuelRYVzNueXBzUWxSeUdFdGx5ZXRXT2taUEdtSXRVNnRJU0o5c1lySEVONFRHZDRabS11eGpvMWx2YXRlM3ZXMC1laE1xcmFKRFIwRzhFUlloQmtPNGJfWF8xazR0anQ5ZDEzaU5Ra3BJemxpYVo4Q1VaX2xyS3FXU21XSjhjbXBMd0pUbkU4SFlF?oc=5
+https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/
+https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
